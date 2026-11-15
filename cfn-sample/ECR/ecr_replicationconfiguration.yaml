@@ -6,7 +6,9 @@ Resources:
     Properties:
       ReplicationConfiguration:
         Rules:
-          - Destinations:
+          - DeleteReplication:
+              Enabled: false
+            Destinations:
               - Region: ""
                 RegistryId: ""
             RepositoryFilters:

@@ -1,0 +1,13 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleEc2Transitgatewaynetworkfunctionattachment:
+    Type: AWS::EC2::TransitGatewayNetworkFunctionAttachment
+    Properties:
+      AvailabilityZoneIds: []
+      AvailabilityZones: []
+      ServiceName: ""
+      TransitGatewayId: ""
+      Tags:
+        - Key: ""
+          Value: ""

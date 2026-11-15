@@ -201,6 +201,11 @@ Resources:
             RemoteMcp:
               Url: ""
               Headers: {}
+              OutboundAuth:
+                AwsIam:
+                  Region: ""
+                  Service: ""
+                None: {}
       Truncation:
         Strategy: ""
         Config:

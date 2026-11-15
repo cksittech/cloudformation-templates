@@ -36,6 +36,9 @@ Resources:
               Tags: {}
             SelfManagedLatticeResource:
               ResourceConfigurationIdentifier: ""
+      DomainOverride:
+        AlternateDomains: []
+        DefaultDomain: ""
       InterceptorConfigurations:
         - InterceptionPoints: []
           InputConfiguration:

@@ -8,6 +8,10 @@ Resources:
         Azure:
           ClientIdentifier: ""
           TenantIdentifier: ""
+        Gcp:
+          GcpOrganizationId: ""
+          ServiceAccountEmail: ""
+          WorkloadIdentityPoolProvider: ""
       Tags:
         - Key: ""
           Value: ""

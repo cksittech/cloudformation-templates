@@ -45,6 +45,13 @@ Resources:
           SecretsManager:
             RoleArn: ""
             SecretArn: ""
+      RtmpPushSettings:
+        ApplicationName: ""
+        StreamName: ""
+        TlsEncryption:
+          EncryptionType: ""
+          EncryptionConfiguration:
+            Public: {}
       Tags:
         - Key: ""
           Value: ""

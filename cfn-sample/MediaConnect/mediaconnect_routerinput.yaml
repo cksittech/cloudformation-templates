@@ -28,6 +28,14 @@ Resources:
             - Rist:
                 Port: 0
                 RecoveryLatencyMilliseconds: 0
+              RtmpPush:
+                NamingType: ""
+                Port: 0
+                NamingConfiguration:
+                  Automatic: {}
+                  Manual:
+                    ApplicationName: ""
+                    StreamName: ""
               Rtp:
                 ForwardErrorCorrection: ""
                 Port: 0
@@ -78,6 +86,22 @@ Resources:
               Rtp:
                 ForwardErrorCorrection: ""
                 Port: 0
+              SrtCaller:
+                MinimumLatencyMilliseconds: 0
+                SourceAddress: ""
+                SourcePort: 0
+                StreamId: ""
+                DecryptionConfiguration:
+                  EncryptionKey:
+                    RoleArn: ""
+                    SecretArn: ""
+              SrtListener:
+                MinimumLatencyMilliseconds: 0
+                Port: 0
+                DecryptionConfiguration:
+                  EncryptionKey:
+                    RoleArn: ""
+                    SecretArn: ""
         Standard:
           NetworkInterfaceArn: ""
           Protocol: ""
@@ -85,6 +109,14 @@ Resources:
             Rist:
               Port: 0
               RecoveryLatencyMilliseconds: 0
+            RtmpPush:
+              NamingType: ""
+              Port: 0
+              NamingConfiguration:
+                Automatic: {}
+                Manual:
+                  ApplicationName: ""
+                  StreamName: ""
             Rtp:
               ForwardErrorCorrection: ""
               Port: 0

@@ -1,0 +1,9 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleEc2Fcapolicyassociation:
+    Type: AWS::EC2::FcaPolicyAssociation
+    Properties:
+      FcaPolicyId: ""
+      NetworkResourceId: ""
+      NetworkResourceScopeType: ""

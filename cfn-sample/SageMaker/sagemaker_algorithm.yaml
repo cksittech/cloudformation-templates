@@ -1,0 +1,62 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleSagemakerAlgorithm:
+    Type: AWS::SageMaker::Algorithm
+    Properties:
+      AlgorithmDescription: ""
+      AlgorithmName: ""
+      CertifyForMarketplace: false
+      InferenceSpecification:
+        SupportedContentTypes: []
+        SupportedRealtimeInferenceInstanceTypes: []
+        SupportedResponseMIMETypes: []
+        SupportedTransformInstanceTypes: []
+        Containers:
+          - ContainerHostname: ""
+            Framework: ""
+            FrameworkVersion: ""
+            Image: ""
+            ImageDigest: ""
+            IsCheckpoint: false
+            NearestModelName: ""
+            Environment: {}
+            ModelInput:
+              DataInputConfig: ""
+      Tags:
+        - Key: ""
+          Value: ""
+      TrainingSpecification:
+        SupportedTrainingInstanceTypes: []
+        SupportsDistributedTraining: false
+        TrainingImage: ""
+        TrainingImageDigest: ""
+        MetricDefinitions:
+          - Name: ""
+            Regex: ""
+        SupportedHyperParameters:
+          - DefaultValue: ""
+            Description: ""
+            IsRequired: false
+            IsTunable: false
+            Name: ""
+            Type: ""
+            Range:
+              CategoricalParameterRangeSpecification:
+                Values: []
+              ContinuousParameterRangeSpecification:
+                MaxValue: ""
+                MinValue: ""
+              IntegerParameterRangeSpecification:
+                MaxValue: ""
+                MinValue: ""
+        SupportedTuningJobObjectiveMetrics:
+          - MetricName: ""
+            Type: ""
+        TrainingChannels:
+          - Description: ""
+            IsRequired: false
+            Name: ""
+            SupportedCompressionTypes: []
+            SupportedContentTypes: []
+            SupportedInputModes: []

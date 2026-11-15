@@ -45,6 +45,13 @@ Resources:
                 Value: ""
       MonetizationConfig:
         CurrencyMode: ""
+        ConnectedAccountConfigs:
+          - ConnectedAccountArn: ""
+            PaymentNetworks:
+              - Chain: ""
+                Prices:
+                  - Amount: ""
+                    Currency: ""
         CryptoConfig:
           PaymentNetworks:
             - Chain: ""

@@ -62,6 +62,8 @@ Resources:
           CertificateArn: ""
           DatabaseName: ""
           Port: 0
+          S3AccessRoleArn: ""
+          S3Path: ""
           SecretsManagerOracleAsmAccessRoleArn: ""
           SecretsManagerOracleAsmSecretId: ""
           SecretsManagerSecurityDbEncryptionAccessRoleArn: ""

@@ -1,0 +1,36 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleEc2Fcapolicy:
+    Type: AWS::EC2::FcaPolicy
+    Properties:
+      Description: ""
+      NetworkResourceType: ""
+      ShowBackEnabled: false
+      InstanceFcaPolicyDocument:
+        Dimensions: []
+        ReportingGranularity: []
+        CidrRangeSpecifications:
+          PrefixesType: ""
+          Prefixes:
+            - CidrLabel: ""
+              CidrRange: ""
+      NatFcaPolicyDocument:
+        Dimensions: []
+        ReportingGranularity: []
+        CidrRangeSpecifications:
+          PrefixesType: ""
+          Prefixes:
+            - CidrLabel: ""
+              CidrRange: ""
+      PcxFcaPolicyDocument:
+        Dimensions: []
+        ReportingGranularity: []
+        CidrRangeSpecifications:
+          PrefixesType: ""
+          Prefixes:
+            - CidrLabel: ""
+              CidrRange: ""
+      Tags:
+        - Key: ""
+          Value: ""

@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleNetworksecuritymanagerDeployment:
+    Type: AWS::NetworkSecurityManager::Deployment
+    Properties:
+      DeploymentDescription: ""
+      DeploymentName: ""
+      AssociatedPolicyList:
+        - PolicyArn: ""
+      AssociatedScopeList:
+        - ScopeArn: ""
+      DeploymentConfiguration:
+        EnableCrossAccountVisibility: false
+      Tags:
+        - Key: ""
+          Value: ""

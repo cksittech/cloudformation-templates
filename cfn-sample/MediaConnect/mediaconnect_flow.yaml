@@ -83,6 +83,12 @@ Resources:
             SecretsManager:
               RoleArn: ""
               SecretArn: ""
+        RtmpPushSettings:
+          NamingConfiguration:
+            Automatic: {}
+            Manual:
+              ApplicationName: ""
+              StreamName: ""
         Tags:
           - Key: ""
             Value: ""

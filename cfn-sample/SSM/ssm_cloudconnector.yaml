@@ -18,6 +18,14 @@ Resources:
             Subscriptions:
               - DisplayName: ""
                 Id: ""
+        GcpConfiguration:
+          OrganizationId: ""
+          ServiceAccountEmail: ""
+          WorkloadIdentityPoolProvider: ""
+          Targets:
+            Projects:
+              - ProjectDisplayName: ""
+                ProjectId: ""
       Tags:
         - Key: ""
           Value: ""

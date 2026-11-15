@@ -8,6 +8,12 @@ Resources:
       EncryptionConfiguration:
         KMSKeyArn: ""
         SSEAlgorithm: ""
+      LoggingConfiguration:
+        TargetBucket: ""
+        TargetPrefix: ""
+        TargetObjectKeyFormat:
+          PartitionedPrefix:
+            PartitionDateSource: ""
       MetricsConfiguration:
         Status: "Disabled"
       ReplicationConfiguration:

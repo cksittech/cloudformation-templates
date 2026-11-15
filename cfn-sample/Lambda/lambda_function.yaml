@@ -19,6 +19,8 @@ Resources:
       Role: ""
       Runtime: ""
       Timeout: 0
+      AcceleratorConfig:
+        AcceleratorMemorySize: 0
       CapacityProviderConfig:
         LambdaManagedInstancesCapacityProviderConfig:
           CapacityProviderArn: ""
@@ -59,6 +61,9 @@ Resources:
         LogFormat: ""
         LogGroup: ""
         SystemLogLevel: ""
+      RuntimeConfig:
+        RuntimeAlias: ""
+        RuntimeArn: ""
       RuntimeManagementConfig:
         RuntimeVersionArn: ""
         UpdateRuntimeOn: ""

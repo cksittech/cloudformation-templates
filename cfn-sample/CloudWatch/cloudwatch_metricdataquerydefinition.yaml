@@ -1,0 +1,12 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCloudwatchMetricdataquerydefinition:
+    Type: AWS::CloudWatch::MetricDataQueryDefinition
+    Properties:
+      Expression: ""
+      Path: ""
+      Type: ""
+      Tags:
+        - Key: ""
+          Value: ""

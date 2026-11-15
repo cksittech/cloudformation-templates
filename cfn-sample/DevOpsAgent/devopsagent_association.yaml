@@ -7,6 +7,15 @@ Resources:
       AgentSpaceId: ""
       LinkedAssociationIds: []
       ServiceId: ""
+      Capabilities:
+        CodeChangeRiskAnalysis:
+          Enabled: false
+          TriggerFilterGroups:
+            - Events: []
+              TargetBranches:
+                Patterns: []
+        CodeChangeRiskAnalysisAutomatedTesting:
+          Enabled: false
       Configuration:
         Aws:
           AccountId: ""
@@ -31,6 +40,7 @@ Resources:
         GitHub:
           Owner: ""
           OwnerType: ""
+          ReleaseManagementAssociationId: ""
           RepoId: ""
           RepoName: ""
         GitLab:
@@ -38,6 +48,7 @@ Resources:
           InstanceIdentifier: ""
           ProjectId: ""
           ProjectPath: ""
+          ReleaseManagementAssociationId: ""
         MCPServer:
           Description: ""
           EnableWebhookUpdates: false
@@ -69,6 +80,12 @@ Resources:
           CustomerEmail: ""
           EnableWebhookUpdates: false
           Services: []
+        ReleaseManagement:
+          Name: ""
+          NetworkAccess:
+            PrivateAccess:
+              PrivateConnectionName: ""
+              RuntimeRoleArn: ""
         ServiceNow:
           EnableWebhookUpdates: false
           InstanceId: ""

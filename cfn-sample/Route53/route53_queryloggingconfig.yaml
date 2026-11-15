@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRoute53Queryloggingconfig:
+    Type: AWS::Route53::QueryLoggingConfig
+    Properties:
+      CloudWatchLogsLogGroupArn: ""
+      HostedZoneId: ""

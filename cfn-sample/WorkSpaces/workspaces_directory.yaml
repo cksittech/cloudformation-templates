@@ -1,0 +1,72 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleWorkspacesDirectory:
+    Type: AWS::WorkSpaces::Directory
+    Properties:
+      EnableSelfService: false
+      EndpointEncryptionMode: ""
+      IdcInstanceArn: ""
+      IpGroupIds: []
+      SubnetIds: []
+      Tenancy: ""
+      UserIdentityType: ""
+      WorkspaceDirectoryDescription: ""
+      WorkspaceDirectoryName: ""
+      WorkspaceType: ""
+      ActiveDirectoryConfig:
+        DomainName: ""
+        ServiceAccountSecretArn: ""
+      CertificateBasedAuthProperties:
+        CertificateAuthorityArn: ""
+        Status: ""
+      MicrosoftEntraConfig:
+        ApplicationConfigSecretArn: ""
+        TenantId: ""
+      SamlProperties:
+        RelayStateParameterName: ""
+        Status: ""
+        UserAccessUrl: ""
+      SelfservicePermissions:
+        ChangeComputeType: ""
+        IncreaseVolumeSize: ""
+        RebuildWorkspace: ""
+        RestartWorkspace: ""
+        SwitchRunningMode: ""
+      StreamingProperties:
+        StreamingExperiencePreferredProtocol: ""
+        GlobalAccelerator:
+          Mode: ""
+          PreferredProtocol: ""
+        StorageConnectors:
+          - ConnectorType: ""
+            Status: ""
+        UserSettings:
+          - Action: ""
+            MaximumLength: 0
+            Permission: ""
+      Tags:
+        - Key: ""
+          Value: ""
+      WorkspaceAccessProperties:
+        DeviceTypeAndroid: ""
+        DeviceTypeChromeOs: ""
+        DeviceTypeIos: ""
+        DeviceTypeLinux: ""
+        DeviceTypeOsx: ""
+        DeviceTypeWeb: ""
+        DeviceTypeWindows: ""
+        DeviceTypeWorkSpacesThinClient: ""
+        DeviceTypeZeroClient: ""
+        AccessEndpointConfig:
+          InternetFallbackProtocols: []
+          AccessEndpoints:
+            - AccessEndpointType: ""
+              VpcEndpointId: ""
+      WorkspaceCreationProperties:
+        CustomSecurityGroupId: ""
+        DefaultOu: ""
+        EnableInternetAccess: false
+        EnableMaintenanceMode: false
+        InstanceIamRoleArn: ""
+        UserEnabledAsLocalAdministrator: false

@@ -26,6 +26,12 @@ Resources:
         BridgeArn: ""
         VpcInterfaceAttachment:
           VpcInterfaceName: ""
+      RtmpPushSettings:
+        NamingConfiguration:
+          Automatic: {}
+          Manual:
+            ApplicationName: ""
+            StreamName: ""
       Tags:
         - Key: ""
           Value: ""

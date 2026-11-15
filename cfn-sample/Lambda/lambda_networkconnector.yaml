@@ -12,6 +12,8 @@ Resources:
           NetworkProtocol: ""
           SecurityGroupIds: []
           SubnetIds: []
+          ElasticIpConfiguration:
+            Type: ""
       Tags:
         - Key: ""
           Value: ""
