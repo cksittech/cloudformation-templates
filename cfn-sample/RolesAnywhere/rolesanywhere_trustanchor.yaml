@@ -4,6 +4,7 @@ Resources:
   CfnSampleRolesanywhereTrustanchor:
     Type: AWS::RolesAnywhere::TrustAnchor
     Properties:
+      CrlDpRevocationEnabled: false
       Enabled: false
       Name: ""
       NotificationSettings:

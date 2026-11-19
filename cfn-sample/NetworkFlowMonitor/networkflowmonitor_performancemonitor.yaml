@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleNetworkflowmonitorPerformancemonitor:
+    Type: AWS::NetworkFlowMonitor::PerformanceMonitor
+    Properties:
+      MonitorName: ""
+      ScopeArn: ""
+      Tags:
+        - Key: ""
+          Value: ""
+      Targets:
+        - Identifier: ""
+          Type: ""

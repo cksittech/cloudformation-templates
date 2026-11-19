@@ -1,0 +1,13 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleSagemakerExtension:
+    Type: AWS::SageMaker::Extension
+    Properties:
+      ClusterArn: ""
+      ConfigurationValues: ""
+      ExtensionName: ""
+      ExtensionVersion: ""
+      Tags:
+        - Key: ""
+          Value: ""

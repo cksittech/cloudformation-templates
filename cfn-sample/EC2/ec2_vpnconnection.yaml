@@ -27,7 +27,9 @@ Resources:
         - DPDTimeoutAction: ""
           DPDTimeoutSeconds: 0
           EnableTunnelLifecycleControl: false
+          Phase1AdditionalKeyExchanges: []
           Phase1LifetimeSeconds: 0
+          Phase2AdditionalKeyExchanges: []
           Phase2LifetimeSeconds: 0
           PreSharedKey: ""
           RekeyFuzzPercentage: 0

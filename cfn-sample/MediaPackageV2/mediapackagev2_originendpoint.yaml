@@ -14,6 +14,7 @@ Resources:
       UriSeparator: ""
       DashManifests:
         - AudioTimelinePattern: ""
+          BandwidthReportingMode: ""
           Compactness: ""
           DrmSignaling: ""
           ManifestName: ""

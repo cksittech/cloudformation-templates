@@ -32,6 +32,12 @@ Resources:
           EmailMessage: ""
           EmailSubject: ""
           SMSMessage: ""
+      DcrConfiguration:
+        AllowedScopes: []
+        AuthenticatedGrantTypes: []
+        EnableStatus: ""
+        OpenDcrEnabled: false
+        OpenDcrGrantTypes: []
       DeviceConfiguration:
         ChallengeRequiredOnNewDevice: false
         DeviceOnlyRememberedOnUserPrompt: false

@@ -1,0 +1,15 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRoute53Healthchecksource:
+    Type: AWS::Route53::HealthCheckSource
+    Properties:
+      HealthCheckSourceConfig:
+        VpcId: ""
+        SubnetConfigurationList:
+          - AvailabilityZoneId: ""
+            SecurityGroupIdList: []
+            SubnetId: ""
+      Tags:
+        - Key: ""
+          Value: ""

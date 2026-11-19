@@ -77,6 +77,13 @@ Resources:
                   DoubleValue: 0
                   StringValue: ""
                   EmptyValue: {}
+      PreEvaluationFilters:
+        AndConditions:
+          - FilterKey: ""
+            FilterType: ""
+            FilterValue: ""
+            Operator: ""
+            ResourceType: ""
       Tags:
         - Key: ""
           Value: ""

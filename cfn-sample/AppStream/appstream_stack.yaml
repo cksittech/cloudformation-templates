@@ -17,6 +17,8 @@ Resources:
         - EndpointType: ""
           VpceId: ""
       AgentAccessConfig:
+        KmsKeyArn: ""
+        ReplaySessionEnabled: false
         S3BucketArn: ""
         ScreenImageFormat: ""
         ScreenResolution: ""

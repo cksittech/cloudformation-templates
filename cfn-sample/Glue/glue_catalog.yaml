@@ -19,7 +19,16 @@ Resources:
           KmsKey: ""
       FederatedCatalog:
         ConnectionName: ""
+        ConnectionType: ""
         Identifier: ""
+        SyncConfiguration:
+          RoleArn: ""
+          AssetsSyncConfiguration:
+            RefreshIntervalMinutes: 0
+            Status: ""
+          LineageSyncConfiguration:
+            RefreshIntervalMinutes: 0
+            Status: ""
       Parameters: {}
       Tags:
         - Key: ""

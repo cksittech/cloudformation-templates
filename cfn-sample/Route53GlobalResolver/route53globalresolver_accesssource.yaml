@@ -6,10 +6,12 @@ Resources:
     Properties:
       Cidr: ""
       ClientToken: ""
+      CoreNetworkEndpointId: ""
       DnsViewId: ""
       IpAddressType: ""
       Name: ""
       Protocol: ""
+      Segment: ""
       Tags:
         - Key: ""
           Value: ""

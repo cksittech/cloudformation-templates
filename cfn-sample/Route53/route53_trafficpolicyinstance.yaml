@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRoute53Trafficpolicyinstance:
+    Type: AWS::Route53::TrafficPolicyInstance
+    Properties:
+      HostedZoneId: ""
+      Name: ""
+      TTL: 0
+      TrafficPolicyId: ""
+      TrafficPolicyVersion: 0

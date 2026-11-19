@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRoute53Recordsetprotection:
+    Type: AWS::Route53::RecordSetProtection
+    Properties:
+      Comment: ""
+      HostedZoneId: ""
+      RecordName: ""
+      RecordType: ""

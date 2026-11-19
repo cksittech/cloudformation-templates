@@ -1,0 +1,19 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRoute53globalresolverCorenetworkendpoint:
+    Type: AWS::Route53GlobalResolver::CoreNetworkEndpoint
+    Properties:
+      ClientToken: ""
+      CoreNetworkArn: ""
+      GlobalResolverId: ""
+      Name: ""
+      IpAddresses:
+        - DnsLabel: ""
+          Ipv4Address: ""
+          Ipv6Address: ""
+          RegionScope: ""
+          Regions: []
+      Tags:
+        - Key: ""
+          Value: ""

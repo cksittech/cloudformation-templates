@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAthenaSystemtables:
+    Type: AWS::Athena::SystemTables
+    Properties:
+      KmsKeyArn: ""
+      TableName: ""
+      Tags:
+        - Key: ""
+          Value: ""

@@ -51,6 +51,11 @@ Resources:
         EventBridgeParameters:
           DetailType: ""
           Source: ""
+        EventBridgePutEventsV2Parameters:
+          DetailType: ""
+          Source: ""
+        EventBridgePutRawEventsParameters:
+          Metadata: {}
         KinesisParameters:
           PartitionKey: ""
         RetryPolicy:

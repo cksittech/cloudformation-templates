@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCognitoUserpoolsessionconfigurationattachment:
+    Type: AWS::Cognito::UserPoolSessionConfigurationAttachment
+    Properties:
+      UserPoolId: ""
+      UserSessionTracking: ""
+      TokenSession:
+        MaxPerUser: 0

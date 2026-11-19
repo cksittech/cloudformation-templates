@@ -10,6 +10,14 @@ Resources:
       PeerRoleArn: ""
       PeerVpcId: ""
       VpcId: ""
+      PeerVpcPeeringConnectionOptions:
+        AllowDnsResolutionFromRemoteVpc: false
+        AllowMultipathResilience: false
+        MultipathResilienceMode: ""
       Tags:
         - Key: ""
           Value: ""
+      VpcPeeringConnectionOptions:
+        AllowDnsResolutionFromRemoteVpc: false
+        AllowMultipathResilience: false
+        MultipathResilienceMode: ""

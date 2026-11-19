@@ -4,6 +4,7 @@ Resources:
   CfnSampleAppintegrationsApplication:
     Type: AWS::AppIntegrations::Application
     Properties:
+      ApplicationType: ""
       Description: ""
       InitializationTimeout: 0
       IsService: false
@@ -17,6 +18,10 @@ Resources:
         ExternalUrlConfig:
           AccessUrl: ""
           ApprovedOrigins: []
+      AuthConfig:
+        AudienceOverride: ""
+        AuthType: ""
+        CredentialProviderIdentifier: ""
       IframeConfig:
         Allow: []
         Sandbox: []

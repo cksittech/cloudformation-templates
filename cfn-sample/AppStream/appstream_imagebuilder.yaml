@@ -19,6 +19,15 @@ Resources:
       AccessEndpoints:
         - EndpointType: ""
           VpceId: ""
+      AgentAccessConfig:
+        S3BucketArn: ""
+        ScreenImageFormat: ""
+        ScreenResolution: ""
+        ScreenshotsUploadEnabled: false
+        UserControlMode: ""
+        Settings:
+          - AgentAction: ""
+            Permission: ""
       DomainJoinInfo:
         DirectoryName: ""
         OrganizationalUnitDistinguishedName: ""

@@ -12,6 +12,7 @@ Resources:
       IsMultiRegionTrail: false
       IsOrganizationTrail: false
       KMSKeyId: ""
+      RecursiveLogging: false
       S3BucketName: ""
       S3KeyPrefix: ""
       SnsTopicName: ""

@@ -7,6 +7,8 @@ Resources:
       DeletionProtectionEnabled: false
       KmsEncryptionKey: ""
       PolicyDocument: ""
+      MetricGroups:
+        - MetricGroup: ""
       MultiRegionProperties:
         Clusters: []
         WitnessRegion: ""

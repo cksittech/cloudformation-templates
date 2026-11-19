@@ -11,6 +11,11 @@ Resources:
       Name: ""
       TemplateType: ""
       Type: ""
+      InferenceConfiguration:
+        MaxTokensToSample: 0
+        Temperature: 0
+        TopK: 0
+        TopP: 0
       Tags: {}
       TemplateConfiguration:
         TextFullAIPromptEditTemplateConfiguration:

@@ -9,6 +9,7 @@ Resources:
       IpAddressType: ""
       Name: ""
       ObservabilityRegion: ""
+      PublicIpStatus: ""
       Regions: []
       Tags:
         - Key: ""

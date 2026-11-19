@@ -5,6 +5,7 @@ Resources:
     Type: AWS::CloudFormation::GeneratedTemplate
     Properties:
       GeneratedTemplateName: ""
+      StackId: ""
       TemplateConfiguration:
         DeletionPolicy: ""
         UpdateReplacePolicy: ""

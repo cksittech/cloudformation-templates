@@ -20,6 +20,8 @@ Resources:
       EncryptionConfiguration:
         KmsKeyId: ""
         Type: ""
+      Environment:
+        Variables: {}
       LoggingConfiguration:
         LogGroupName: ""
       NetworkConfiguration:

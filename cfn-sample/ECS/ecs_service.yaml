@@ -63,6 +63,8 @@ Resources:
         ForceNewDeploymentNonce: ""
       GatewayConnectors:
         - PortName: ""
+          DeregistrationDelay:
+            TimeoutSeconds: 0
           Filters:
             AccessTypes: []
           HealthCheck:

@@ -12,6 +12,11 @@ Resources:
       ConformancePackInputParameters:
         - ParameterName: ""
           ParameterValue: ""
+      Scope:
+        TagKey: ""
+        TagValue: ""
+      Source:
+        SourceIdentifier: ""
       Tags:
         - Key: ""
           Value: ""

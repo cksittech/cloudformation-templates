@@ -137,6 +137,9 @@ Resources:
       Tags:
         - Key: ""
           Value: ""
+      TrustedExecutionConfiguration:
+        AttestationPolicy: ""
+        IsolationMode: ""
       Volumes:
         - ConfiguredAtLaunch: false
           Name: ""
