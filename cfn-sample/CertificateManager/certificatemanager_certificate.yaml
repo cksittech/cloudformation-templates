@@ -7,8 +7,10 @@ Resources:
       CertificateAuthorityArn: ""
       CertificateExport: ""
       CertificateTransparencyLoggingPreference: ""
+      CertificateUsage: ""
       DomainName: ""
       KeyAlgorithm: ""
+      RootHierarchyType: ""
       SubjectAlternativeNames: []
       ValidationMethod: ""
       DomainValidationOptions:

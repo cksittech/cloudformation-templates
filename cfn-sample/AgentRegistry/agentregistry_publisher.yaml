@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAgentregistryPublisher:
+    Type: AWS::AgentRegistry::Publisher
+    Properties:
+      Tags:
+        - Key: ""
+          Value: ""
+      Value:
+        Domain: ""

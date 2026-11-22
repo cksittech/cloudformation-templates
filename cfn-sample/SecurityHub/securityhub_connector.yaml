@@ -13,4 +13,10 @@ Resources:
           ScopeConfiguration:
             ScopeType: ""
             ScopeValues: []
+        GCP:
+          AWSConfigConnectorArn: ""
+          GCPRegions: []
+          ScopeConfiguration:
+            ScopeType: ""
+            ScopeValues: []
       Tags: {}

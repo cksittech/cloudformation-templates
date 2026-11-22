@@ -1,0 +1,15 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleLambdaRuntimealias:
+    Type: AWS::Lambda::RuntimeAlias
+    Properties:
+      Description: ""
+      Name: ""
+      RuntimeName: ""
+      RuntimeVersion: ""
+      ReleaseLifecycle:
+        DeprecationDate: ""
+        FunctionCreateBlockDate: ""
+        FunctionUpdateBlockDate: ""
+        ReleaseState: ""

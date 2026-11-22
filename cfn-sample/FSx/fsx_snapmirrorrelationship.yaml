@@ -1,0 +1,16 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleFsxSnapmirrorrelationship:
+    Type: AWS::FSx::SnapmirrorRelationship
+    Properties:
+      PolicyId: ""
+      ThrottleInKbps: 0
+      TransferSchedule: ""
+      Destination:
+        VolumeId: ""
+      Source:
+        Path: ""
+      Tags:
+        - Key: ""
+          Value: ""

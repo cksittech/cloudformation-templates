@@ -75,6 +75,13 @@ Resources:
             MountPath: ""
           SessionStorage:
             MountPath: ""
+      HooksConfiguration:
+        Build:
+          Warmup:
+            Action:
+              HttpPost:
+                Path: ""
+                Port: 0
       LifecycleConfiguration:
         IdleRuntimeSessionTimeout: 0
         MaxLifetime: 0
@@ -85,4 +92,6 @@ Resources:
           Subnets: []
       RequestHeaderConfiguration:
         RequestHeaderAllowlist: []
+      ResourceConfigurations:
+        - MinimumMemoryInMiB: 0
       Tags: {}

@@ -1,0 +1,21 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleFsxSnapshotpolicy:
+    Type: AWS::FSx::SnapshotPolicy
+    Properties:
+      Enabled: false
+      FileSystemId: ""
+      Name: ""
+      StorageVirtualMachineId: ""
+      Schedules:
+        - Count: 0
+          Name: ""
+          Prefix: ""
+          SnapmirrorLabel: ""
+          RetentionPeriod:
+            Type: ""
+            Value: 0
+      Tags:
+        - Key: ""
+          Value: ""

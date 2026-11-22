@@ -9,6 +9,7 @@ Resources:
       Domains: []
       Enabled: false
       Name: ""
+      OnDomainTakeover: ""
       Customizations:
         Certificate:
           Arn: ""
@@ -18,6 +19,9 @@ Resources:
         WebAcl:
           Action: ""
           Arn: ""
+      DomainMappings:
+        - Domain: ""
+          ServeOn: ""
       ManagedCertificateRequest:
         CertificateTransparencyLoggingPreference: ""
         PrimaryDomainName: ""

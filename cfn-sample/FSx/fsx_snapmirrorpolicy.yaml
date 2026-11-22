@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleFsxSnapmirrorpolicy:
+    Type: AWS::FSx::SnapmirrorPolicy
+    Properties:
+      FileSystemId: ""
+      Name: ""
+      NetworkCompressionEnabled: false
+      SnapshotCopyMode: ""
+      StorageVirtualMachineId: ""
+      ThrottleInKbps: 0
+      TransferSchedule: ""
+      RetentionRules:
+        - Count: 0
+          CreationSchedule: ""
+          Label: ""
+      Tags:
+        - Key: ""
+          Value: ""

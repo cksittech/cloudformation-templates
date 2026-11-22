@@ -1,0 +1,19 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCloudfrontFieldlevelencryptionconfig:
+    Type: AWS::CloudFront::FieldLevelEncryptionConfig
+    Properties:
+      CallerReference: ""
+      Comment: ""
+      ContentTypeProfileConfig:
+        ForwardWhenContentTypeIsUnknown: false
+        ContentTypeProfiles:
+          - ContentType: ""
+            Format: ""
+            ProfileId: ""
+      QueryArgProfileConfig:
+        ForwardWhenQueryArgProfileIsUnknown: false
+        QueryArgProfiles:
+          - ProfileId: ""
+            QueryArg: ""

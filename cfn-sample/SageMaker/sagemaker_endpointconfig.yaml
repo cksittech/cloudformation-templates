@@ -19,6 +19,9 @@ Resources:
             ErrorTopic: ""
             IncludeInferenceResponseIn: []
             SuccessTopic: ""
+      CrossRegionTrafficConfig:
+        MaxCrossRegionPercentPerEndpoint: 0
+        MaxInvocationsPerSecondPerInstance: 0
       DataCaptureConfig:
         DestinationS3Uri: ""
         EnableCapture: false

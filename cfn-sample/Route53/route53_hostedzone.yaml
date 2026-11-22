@@ -8,8 +8,13 @@ Resources:
       Name: ""
       HostedZoneConfig:
         Comment: ""
+        HostedZoneTier: ""
       HostedZoneFeatures:
         EnableAcceleratedRecovery: false
+        EnablePublicDNSFallback: false
+        ChangeGuardrails:
+          - Name: ""
+            Status: ""
       HostedZoneTags:
         - Key: ""
           Value: ""

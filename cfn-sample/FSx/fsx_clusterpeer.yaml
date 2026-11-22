@@ -1,0 +1,15 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleFsxClusterpeer:
+    Type: AWS::FSx::ClusterPeer
+    Properties:
+      AllowedSvmIds: []
+      AllowedSvmMode: ""
+      FileSystemId: ""
+      PassphraseSecretArn: ""
+      PeerAddresses: []
+      PeerClusterName: ""
+      Tags:
+        - Key: ""
+          Value: ""

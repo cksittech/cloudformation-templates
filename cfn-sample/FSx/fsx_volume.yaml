@@ -21,6 +21,9 @@ Resources:
         AggregateConfiguration:
           Aggregates: []
           ConstituentsPerAggregate: 0
+        CloneConfiguration:
+          ParentVolumeId: ""
+          SnapshotId: ""
         SnaplockConfiguration:
           AuditLogVolume: ""
           PrivilegedDelete: ""

@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleSagemakerEndpointpolicy:
+    Type: AWS::SageMaker::EndpointPolicy
+    Properties:
+      EndpointArn: ""
+      PolicyDocument: {}

@@ -437,6 +437,7 @@ Resources:
                 Destination:
                   DestinationRefId: ""
                 MediapackageV2GroupSettings:
+                  CaptionLanguageSetting: ""
                   Id3Behavior: ""
                   KlvBehavior: ""
                   NielsenId3Behavior: ""

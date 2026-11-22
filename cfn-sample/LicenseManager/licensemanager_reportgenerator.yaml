@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleLicensemanagerReportgenerator:
+    Type: AWS::LicenseManager::ReportGenerator
+    Properties:
+      Description: ""
+      ReportGeneratorName: ""
+      ReportType: []
+      ReportContext:
+        LicenseAssetGroupArns: []
+        LicenseConfigurationArns: []
+        ReportEndDate: ""
+        ReportStartDate: ""
+      ReportFrequency:
+        Period: ""
+        Value: 0
+      Tags:
+        - Key: ""
+          Value: ""

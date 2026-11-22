@@ -38,6 +38,9 @@ Resources:
             Values: []
       OrganizationConfiguration:
         AccountIds: []
+        ExcludedAccountIds: []
+        ExcludedOrganizationalUnitIds: []
+        OrganizationalUnitIds: []
         RuleApplyOrder: ""
       Schedule:
         ExecutionWindowInMinutes: 0

@@ -129,6 +129,7 @@ Resources:
               HTTPPort: 80
               HTTPSPort: 443
               IpAddressType: ""
+              OriginHttpVersion: ""
               OriginKeepaliveTimeout: 5
               OriginProtocolPolicy: ""
               OriginReadTimeout: 30
@@ -145,6 +146,7 @@ Resources:
               OriginAccessIdentity: ""
               OriginReadTimeout: 30
             VpcOriginConfig:
+              OriginHttpVersion: ""
               OriginKeepaliveTimeout: 5
               OriginReadTimeout: 30
               OwnerAccountId: ""

@@ -22,6 +22,20 @@ Resources:
             VmScanning:
               ScopeType: ""
               ScopeValues: []
+        Gcp:
+          AutoInstallVMScanner: true
+          AwsConfigConnectorArn: ""
+          GcpRegions: []
+          ScopeConfiguration:
+            ContainerImageScanning:
+              ScopeType: ""
+              ScopeValues: []
+            ServerlessScanning:
+              ScopeType: ""
+              ScopeValues: []
+            VmScanning:
+              ScopeType: ""
+              ScopeValues: []
       Tags:
         - Key: ""
           Value: ""

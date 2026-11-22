@@ -15,6 +15,9 @@ Resources:
         SseType: ""
       MetadataConfiguration:
         NonFilterableMetadataKeys: []
+        TextSearchConfigurations:
+          - Language: ""
+            MetadataKey: ""
       Tags:
         - Key: ""
           Value: ""

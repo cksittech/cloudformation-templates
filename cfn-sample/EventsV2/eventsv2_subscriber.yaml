@@ -43,6 +43,16 @@ Resources:
           InvocationType: ""
           Qualifier: ""
           TenantId: ""
+        MskParameters:
+          Acks: ""
+          ClientId: ""
+          Compression: ""
+          Connectivity: ""
+          PartitionKey: ""
+          TopicName: ""
+          Headers:
+            - Key: ""
+              Value: ""
         SnsParameters:
           MessageDeduplicationId: ""
           MessageGroupId: ""

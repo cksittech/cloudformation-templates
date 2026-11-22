@@ -40,6 +40,27 @@ Resources:
               Source:
                 FromUrl:
                   Url: ""
+                  CredentialProviderConfigurations:
+                    - CredentialProviderType: ""
+                      CredentialProvider:
+                        IamCredentialProvider:
+                          Region: ""
+                          RoleArn: ""
+                          Service: ""
+            SkillPackage:
+              Source:
+                FromUrl:
+                  Url: ""
+                  CredentialProviderConfigurations:
+                    - CredentialProviderType: ""
+                      CredentialProvider:
+                        IamCredentialProvider:
+                          Region: ""
+                          RoleArn: ""
+                          Service: ""
+            SourceConfiguration:
+              S3:
+                BucketOwnerAccountId: ""
         Agui:
           Source:
             FromUrl:

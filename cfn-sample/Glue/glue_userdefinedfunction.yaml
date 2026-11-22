@@ -4,10 +4,12 @@ Resources:
   CfnSampleGlueUserdefinedfunction:
     Type: AWS::Glue::UserDefinedFunction
     Properties:
+      ArtifactLocation: ""
       ClassName: ""
       DatabaseName: ""
       FunctionName: ""
       FunctionType: ""
+      GovernanceMode: ""
       OwnerName: ""
       OwnerType: ""
       ResourceUris:

@@ -43,6 +43,12 @@ Resources:
               Include: []
         AwsOrg:
           Arn: ""
+        CostAndUsageReportsPublish:
+          PrefixLevel:
+            IsEnabled: false
+            SelectionCriteria:
+              MaxDepth: 0
+              MinDepth: 0
         DataExport:
           CloudWatchMetrics:
             IsEnabled: false
@@ -85,6 +91,8 @@ Resources:
         Include:
           Buckets: []
           Regions: []
+        IntAccessTiers:
+          IsEnabled: false
       Tags:
         - Key: ""
           Value: ""

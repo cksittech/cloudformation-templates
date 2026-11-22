@@ -1,0 +1,27 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleOpensearchmemorySpace:
+    Type: AWS::OpenSearchMemory::Space
+    Properties:
+      EventExpiryDays: 0
+      ExtractionModelId: ""
+      MemoryExpiryDays: 0
+      Name: ""
+      EncryptionConfiguration:
+        KmsKeyArn: ""
+      MemoryStrategies:
+        - Description: ""
+          Name: ""
+          Type: ""
+          Configuration:
+            ConsolidationEnabled: false
+            ExtractEveryNMessages: 0
+            ExtractEveryNTokens: 0
+            ExtractionPrompt: ""
+            ExtractionSeedRecentN: 0
+            ExtractionSeedTopK: 0
+            IdleTimeoutSeconds: 0
+      Tags:
+        - Key: ""
+          Value: ""

@@ -1,0 +1,25 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleSagemakerInferencerouter:
+    Type: AWS::SageMaker::InferenceRouter
+    Properties:
+      InferenceRouterName: ""
+      RoutingTargets:
+        - Name: ""
+          RoutingPreference: ""
+          AsyncInferenceConfig:
+            ClientConfig:
+              MaxTimeInBacklogSeconds: 0
+            OutputConfig:
+              KmsKeyId: ""
+              S3FailurePath: ""
+              S3OutputPath: ""
+              NotificationConfig:
+                ErrorTopic: ""
+                SuccessTopic: ""
+          Destinations:
+            - ResourceArn: ""
+      Tags:
+        - Key: ""
+          Value: ""

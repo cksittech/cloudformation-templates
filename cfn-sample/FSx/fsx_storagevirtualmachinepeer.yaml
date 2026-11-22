@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleFsxStoragevirtualmachinepeer:
+    Type: AWS::FSx::StorageVirtualMachinePeer
+    Properties:
+      Applications: []
+      PeerClusterName: ""
+      PeerSvmAlias: ""
+      PeerSvmName: ""
+      StorageVirtualMachineId: ""
+      Tags:
+        - Key: ""
+          Value: ""

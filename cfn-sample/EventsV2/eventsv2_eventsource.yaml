@@ -19,6 +19,34 @@ Resources:
           Pattern: ""
           OnFailureConfiguration:
             Arn: ""
+        WebhookEventsConfiguration:
+          KmsKeyIdentifier: ""
+          MetadataHttpHeaders: []
+          RoleArn: ""
+          AuthConfiguration:
+            BasicHttpAuthConfiguration:
+              Password: ""
+              Username: ""
+            HmacAuthConfiguration:
+              Algorithm: ""
+              Delimiter: ""
+              Encoding: ""
+              MessageIdHttpHeader: ""
+              SecretEncoding: ""
+              SecretValue: ""
+              SignatureHttpHeader: ""
+              SignaturePrefix: ""
+              SignedMessageComposition: ""
+              TimestampHttpHeader: ""
+              TimestampPrefix: ""
+              TimestampToleranceInSeconds: 0
+            StaticTokenAuthConfiguration:
+              SecretValue: ""
+              TokenHttpHeader: ""
+          DeduplicationConfiguration:
+            DeduplicationType: ""
+      Details:
+        WebhookDetails: {}
       Tags:
         - Key: ""
           Value: ""

@@ -8,6 +8,8 @@ Resources:
       Name: ""
       Scope: ""
       TokenDomains: []
+      AnalyticsConfig:
+        Mode: ""
       ApplicationConfig:
         Attributes:
           - Name: ""

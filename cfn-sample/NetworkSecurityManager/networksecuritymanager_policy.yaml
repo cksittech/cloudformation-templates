@@ -14,6 +14,11 @@ Resources:
       PolicyConfiguration:
         RemediationEnabled: false
         ResourcesCleanUp: false
+        IgwFirewallConfig:
+          DefaultSubnetConnectivity: ""
+          SubnetConnectivityOverrides:
+            - ConnectivityType: ""
+              Scopes: []
         WafConfig:
           ConflictResolution: ""
           ExistingCustomerWebACLResolution: ""

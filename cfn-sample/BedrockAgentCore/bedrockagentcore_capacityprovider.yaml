@@ -19,6 +19,8 @@ Resources:
                 CapacityReservationTarget:
                   CapacityReservationId: ""
                   CapacityReservationResourceGroupArn: ""
+              CpuOptions:
+                NestedVirtualization: ""
               EphemeralVolumes:
                 - DeviceName: ""
                   VirtualName: ""

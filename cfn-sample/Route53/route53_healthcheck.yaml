@@ -7,8 +7,10 @@ Resources:
       HealthCheckConfig:
         ChildHealthChecks: []
         EnableSNI: false
+        EndpointType: ""
         FailureThreshold: 0
         FullyQualifiedDomainName: ""
+        HealthCheckSourceId: ""
         HealthThreshold: 0
         IPAddress: ""
         InsufficientDataHealthStatus: ""

@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleLambdaRuntimeversion:
+    Type: AWS::Lambda::RuntimeVersion
+    Properties:
+      ImageUri: ""
+      Name: ""
+      ReleaseNotes: ""
+      RuntimeName: ""

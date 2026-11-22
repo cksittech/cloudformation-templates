@@ -17,6 +17,9 @@ Resources:
       TTL: ""
       Type: ""
       Weight: 0
+      AZAffinity:
+        LocationId: ""
+        LocationType: ""
       AliasTarget:
         DNSName: ""
         EvaluateTargetHealth: false
