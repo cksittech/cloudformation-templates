@@ -1,0 +1,9 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleApiportalPortalpublication:
+    Type: AWS::APIPortal::PortalPublication
+    Properties:
+      ChangeToken: ""
+      Description: ""
+      PortalArn: ""

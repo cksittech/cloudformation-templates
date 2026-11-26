@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleKinesisQueue:
+    Type: AWS::Kinesis::Queue
+    Properties:
+      QueueName: ""
+      QueueAttributes:
+        VisibilityTimeoutSeconds: 30
+        DeadLetterConfiguration:
+          MaxReceiveCount: 0
+          TargetType: ""
+      StreamConfigurationList:
+        - StreamARN: ""
+          StartingPosition:
+            Timestamp: ""
+            Type: ""
+      Tags:
+        - Key: ""
+          Value: ""

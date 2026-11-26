@@ -1,0 +1,18 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleApiportalProductapipage:
+    Type: AWS::APIPortal::ProductApiPage
+    Properties:
+      ManagedApiId: ""
+      ProductId: ""
+      TryItState: ""
+      DisplayContent:
+        None: {}
+        Overrides:
+          ApiUrl: ""
+          Body: ""
+          OperationName: ""
+      Tags:
+        - Key: ""
+          Value: ""

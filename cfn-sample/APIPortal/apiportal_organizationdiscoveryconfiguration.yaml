@@ -1,0 +1,19 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleApiportalOrganizationdiscoveryconfiguration:
+    Type: AWS::APIPortal::OrganizationDiscoveryConfiguration
+    Properties:
+      DiscoveryFeatures: []
+      DiscoverySources: []
+      DiscoveryFilters:
+        ExclusionFilters:
+          AccountIds: []
+          OrganizationalUnitIds: []
+          ResourceArns: []
+        InclusionFilters:
+          AccountIds: []
+          OrganizationalUnitIds: []
+      Tags:
+        - Key: ""
+          Value: ""

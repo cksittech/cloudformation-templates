@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCognitoCimdpolicy:
+    Type: AWS::Cognito::CIMDPolicy
+    Properties:
+      CacheDuration: 0
+      ClientId: ""
+      PolicyName: ""
+      URLPatterns: []
+      UserPoolId: ""

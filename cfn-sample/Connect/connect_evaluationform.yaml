@@ -32,13 +32,22 @@ Resources:
                     Condition:
                       Operator: ""
                       Operands:
-                        - Expression:
+                        - Condition: {}
+                          Expression:
                             Comparator: ""
                             Source:
+                              AiMetricsField: ""
+                              ContactAttributeKey: ""
+                              ContactField: ""
+                              EvaluationMetadataField: ""
                               RefId: ""
+                              SegmentAttributeKey: ""
                               Type: ""
                             Values:
-                              - RefId: ""
+                              - BooleanValue: false
+                                NumericValue: 0
+                                RefId: ""
+                                StringValue: ""
                                 Type: ""
                   MetricConfiguration:
                     MetricName: ""

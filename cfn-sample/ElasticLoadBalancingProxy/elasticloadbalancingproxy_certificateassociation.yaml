@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleElasticloadbalancingproxyCertificateassociation:
+    Type: AWS::ElasticLoadBalancingProxy::CertificateAssociation
+    Properties:
+      CertificateArn: ""
+      ProxyArn: ""

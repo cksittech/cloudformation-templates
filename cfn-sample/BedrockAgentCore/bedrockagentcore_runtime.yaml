@@ -70,6 +70,12 @@ Resources:
           EfsAccessPoint:
             AccessPointArn: ""
             MountPath: ""
+          S3BucketMount:
+            Bucket: ""
+            MountPath: ""
+            Prefix: ""
+            S3BucketOwner: ""
+            S3BucketRegion: ""
           S3FilesAccessPoint:
             AccessPointArn: ""
             MountPath: ""

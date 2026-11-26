@@ -45,6 +45,9 @@ Resources:
               TokenHttpHeader: ""
           DeduplicationConfiguration:
             DeduplicationType: ""
+          LogConfiguration:
+            IncludePayload: ""
+            Level: ""
       Details:
         WebhookDetails: {}
       Tags:

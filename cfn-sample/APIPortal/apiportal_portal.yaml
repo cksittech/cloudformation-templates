@@ -1,0 +1,36 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleApiportalPortal:
+    Type: AWS::APIPortal::Portal
+    Properties:
+      IncludedProductArns: []
+      LogoUri: ""
+      RumAppMonitorName: ""
+      Authorization:
+        FineGrainedAccessControl: ""
+        AuthorizationConfig:
+          CognitoConfig:
+            AppClientId: ""
+            UserPoolArn: ""
+            UserPoolDomain: ""
+          None: {}
+      EndpointConfiguration:
+        ACMManaged:
+          CertificateArn: ""
+          DomainName: ""
+        None: {}
+      PortalContent:
+        Description: ""
+        DisplayName: ""
+        Theme:
+          CustomColors:
+            AccentColor: ""
+            BackgroundColor: ""
+            ErrorValidationColor: ""
+            HeaderColor: ""
+            NavigationColor: ""
+            TextColor: ""
+      Tags:
+        - Key: ""
+          Value: ""

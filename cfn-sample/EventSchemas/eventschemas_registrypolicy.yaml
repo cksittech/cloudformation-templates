@@ -5,5 +5,4 @@ Resources:
     Type: AWS::EventSchemas::RegistryPolicy
     Properties:
       RegistryName: ""
-      RevisionId: ""
       Policy: {}

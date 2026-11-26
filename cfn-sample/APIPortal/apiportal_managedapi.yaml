@@ -1,0 +1,15 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleApiportalManagedapi:
+    Type: AWS::APIPortal::ManagedApi
+    Properties:
+      ApiSignature:
+        Hostname: ""
+        Method: ""
+        Path: ""
+        Port: 0
+        ResourceArn: ""
+      Tags:
+        - Key: ""
+          Value: ""
