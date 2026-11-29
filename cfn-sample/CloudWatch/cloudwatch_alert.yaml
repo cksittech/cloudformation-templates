@@ -17,6 +17,23 @@ Resources:
           Trigger:
             StateValues: []
       Rule:
+        SloRule:
+          SloId: ""
+          Condition:
+            BurnRate:
+              CriticalThreshold: 0
+              ShortWindowMinutes: 0
+              WarningThreshold: 0
+              WindowMinutes: 0
+            ErrorBudget:
+              CriticalThreshold: 0
+              WarningThreshold: 0
+          Evaluation:
+            IntervalSeconds: 0
+            PendingDurationSeconds: 0
+            RecoveryDurationSeconds: 0
+          NoData:
+            TreatAs: ""
         TelemetryRule:
           Condition:
             Comparator: ""
