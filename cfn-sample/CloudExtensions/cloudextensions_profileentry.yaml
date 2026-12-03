@@ -1,0 +1,29 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCloudextensionsProfileentry:
+    Type: AWS::CloudExtensions::ProfileEntry
+    Properties:
+      Approve: []
+      Description: ""
+      ExecutionRole: ""
+      ExtensionId: ""
+      Name: ""
+      ProfileId: ""
+      Interfaces:
+        - InterfaceId: ""
+          Http:
+            Authentication:
+              None: false
+              ExtensionKey:
+                SecretKey:
+                  Literal: ""
+                  Reference: ""
+              RuntimeCredentials: {}
+      Settings: {}
+      Tags:
+        - Key: ""
+          Value: ""
+      VersionPolicy:
+        UpdateStrategy: ""
+        VersionSelector: ""

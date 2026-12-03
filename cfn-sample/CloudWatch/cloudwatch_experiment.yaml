@@ -1,0 +1,28 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCloudwatchExperiment:
+    Type: AWS::CloudWatch::Experiment
+    Properties:
+      Description: ""
+      ExperimentType: ""
+      Name: ""
+      ExperimentConfig:
+        Dataset:
+          CollectTraceStats: false
+          ExecutionRoleArn: ""
+          ResultsLogGroup: ""
+          TraceLogGroups: []
+      Tags:
+        - Key: ""
+          Value: ""
+      Target:
+        Environment: ""
+        Name: ""
+        ServiceName: ""
+        Definition:
+          AgentCoreRuntime:
+            RuntimeArn: ""
+          Custom: {}
+          HttpsEndpoint:
+            BaseUrl: ""

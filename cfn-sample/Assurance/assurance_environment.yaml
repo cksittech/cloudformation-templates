@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAssuranceEnvironment:
+    Type: AWS::Assurance::Environment
+    Properties:
+      Description: ""
+      DomainPrefix: ""
+      EnvironmentName: ""
+      EnvironmentScope: ""
+      KmsKeyArn: ""
+      OperatorRole: ""
+      OrganizationalUnitIds: []
+      Regions: []
+      IdentityStore:
+        IdentityCenterRole: ""
+        InstanceArn: ""
+      Tags:
+        - Key: ""
+          Value: ""

@@ -1,0 +1,22 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCloudextensionsProfile:
+    Type: AWS::CloudExtensions::Profile
+    Properties:
+      Description: ""
+      Name: ""
+      ExtensionDefaults:
+        ExecutionRole: ""
+        InterfaceDefaults:
+          Http:
+            Authentication:
+              None: false
+              ExtensionKey:
+                SecretKey:
+                  Literal: ""
+                  Reference: ""
+              RuntimeCredentials: {}
+      Tags:
+        - Key: ""
+          Value: ""

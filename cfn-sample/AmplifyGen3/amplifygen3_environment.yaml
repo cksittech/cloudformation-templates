@@ -1,0 +1,66 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAmplifygen3Environment:
+    Type: AWS::AmplifyGen3::Environment
+    Properties:
+      AppName: ""
+      EnvironmentName: ""
+      EnvironmentRoleArn: ""
+      EnvironmentRolePermissionMode: ""
+      Backend:
+        Auth: {}
+        Database:
+          BackupRetentionDays: 0
+          MaxBackendCapacityUnits: 0
+        DatabaseLogConfig:
+          CloudWatchLogsConfig:
+            SamplingRate: 0
+            Status: ""
+          S3Config:
+            BucketArn: ""
+            SamplingRate: 0
+            Status: ""
+      EnvironmentVariables:
+        - Comment: ""
+          Key: ""
+          Scope: ""
+          Type: ""
+          Value: ""
+      GradualRolloutConfig:
+        PresetConfig:
+          Preset: ""
+      NetworkConfig:
+        BuildNetworkConnectorArn: ""
+        ComputeNetworkConnectorArn: ""
+      SourceConfig:
+        GitSource:
+          BranchMatchPatterns: []
+          DeploymentTriggerEvents: []
+      Tags:
+        - Key: ""
+          Value: ""
+      WafLogConfigs:
+        - CloudWatchLogsConfig:
+            SamplingRate: 0
+            Scope: ""
+            Status: ""
+          S3Config:
+            BucketArn: ""
+            SamplingRate: 0
+            Scope: ""
+            Status: ""
+      Web:
+        AccessLogConfig:
+          CloudWatchLogsConfig:
+            SamplingRate: 0
+            Status: ""
+          S3Config:
+            BucketArn: ""
+            SamplingRate: 0
+            Status: ""
+        EnvironmentAliasConfig:
+          RoutingMode: ""
+        SkewProtectionConfig:
+          CookieMaxAgeSeconds: 0
+          Status: ""

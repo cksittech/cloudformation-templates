@@ -1,0 +1,18 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAmplifygen3Domainassociation:
+    Type: AWS::AmplifyGen3::DomainAssociation
+    Properties:
+      AppName: ""
+      DnsManagementType: ""
+      DomainName: ""
+      Routing:
+        Alias:
+          AliasArn: ""
+        Redirect:
+          StatusCode: ""
+          TargetUrl: ""
+      Tags:
+        - Key: ""
+          Value: ""

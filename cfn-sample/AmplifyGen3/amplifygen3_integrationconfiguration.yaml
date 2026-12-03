@@ -1,0 +1,27 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleAmplifygen3Integrationconfiguration:
+    Type: AWS::AmplifyGen3::IntegrationConfiguration
+    Properties:
+      IntegrationName: ""
+      IntegrationTypeId: ""
+      EnvironmentVariables:
+        - Key: ""
+          KeyOverride: ""
+          Type: ""
+          Value: ""
+      ResourceConfiguration:
+        Bedrock:
+          ModelId: ""
+          RegionName: ""
+        Custom:
+          ResourceArn: ""
+        Dsql:
+          ClusterArn: ""
+          DatabaseUser: ""
+        S3:
+          BucketArn: ""
+      Tags:
+        - Key: ""
+          Value: ""

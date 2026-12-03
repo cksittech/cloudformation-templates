@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleRedshiftserverlessExpressconfiguration:
+    Type: AWS::RedshiftServerless::ExpressConfiguration
+    Properties:
+      MaxCapacity: 0
+      ConfigParameters:
+        - ParameterKey: ""
+          ParameterValue: ""
+      LoggingConfiguration:
+        LogDestinationType: ""
+        LogExports: []
+        S3TableAction: ""
+        S3TableGranularity: ""
+        S3TableKmsKeyId: ""
+        S3TableNames: []

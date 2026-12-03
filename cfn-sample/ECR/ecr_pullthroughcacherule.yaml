@@ -10,3 +10,4 @@ Resources:
       UpstreamRegistry: ""
       UpstreamRegistryUrl: ""
       UpstreamRepositoryPrefix: ""
+      UpstreamRoleArn: ""

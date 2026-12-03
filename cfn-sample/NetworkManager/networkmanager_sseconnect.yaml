@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleNetworkmanagerSseconnect:
+    Type: AWS::NetworkManager::SseConnect
+    Properties:
+      Description: ""
+      SseLicenseModel: ""
+      SseVendor: ""
+      SseRegions:
+        - RegionName: ""
+      Tags:
+        - Key: ""
+          Value: ""
