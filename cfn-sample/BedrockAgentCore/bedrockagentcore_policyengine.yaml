@@ -7,6 +7,7 @@ Resources:
       Description: ""
       EncryptionKeyArn: ""
       Name: ""
+      PolicyInformationProviderConfiguration: {}
       Tags:
         - Key: ""
           Value: ""

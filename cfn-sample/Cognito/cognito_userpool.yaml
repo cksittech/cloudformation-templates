@@ -25,6 +25,15 @@ Resources:
         RecoveryMechanisms:
           - Name: ""
             Priority: 0
+      AcrConfiguration:
+        Level1:
+          AcrValue: ""
+        Level2:
+          AcrValue: ""
+        Level3:
+          AcrValue: ""
+        Level4:
+          AcrValue: ""
       AdminCreateUserConfig:
         AllowAdminCreateUserOnly: false
         UnusedAccountValidityDays: 0

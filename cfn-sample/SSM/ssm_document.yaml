@@ -4,6 +4,7 @@ Resources:
   CfnSampleSsmDocument:
     Type: AWS::SSM::Document
     Properties:
+      Content: ""
       DocumentFormat: "JSON"
       DocumentType: ""
       Name: ""
@@ -14,7 +15,6 @@ Resources:
         - Key: ""
           Name: ""
           Values: []
-      Content: {}
       Requires:
         - Name: ""
           Version: ""

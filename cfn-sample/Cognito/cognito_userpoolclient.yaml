@@ -19,6 +19,7 @@ Resources:
       IdTokenValidity: 0
       LogoutURLs: []
       PreventUserExistenceErrors: ""
+      PublishSecretsInAWSSecretsManager: false
       ReadAttributes: []
       RefreshTokenValidity: 0
       SupportedIdentityProviders: []

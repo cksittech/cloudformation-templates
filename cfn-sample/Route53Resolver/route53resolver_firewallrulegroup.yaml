@@ -18,6 +18,9 @@ Resources:
           Priority: 0
           Qtype: ""
           FirewallRuleType:
+            AutoAllowlist:
+              ImportFromFirewallDomainListId: ""
+              InitialDataTimeframeHours: 0
             FirewallAdvancedContentCategory:
               Category: ""
             FirewallAdvancedThreatCategory:

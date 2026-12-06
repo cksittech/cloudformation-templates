@@ -7,6 +7,7 @@ Resources:
       AdditionalInfo: ""
       Affinity: ""
       AvailabilityZone: ""
+      AvailabilityZoneId: ""
       DisableApiTermination: false
       EbsOptimized: false
       HostId: ""
@@ -38,6 +39,7 @@ Resources:
             Iops: 0
             KmsKeyId: ""
             SnapshotId: ""
+            Throughput: 0
             VolumeSize: 0
             VolumeType: ""
           NoDevice: {}
@@ -46,11 +48,6 @@ Resources:
         ThreadsPerCore: 0
       CreditSpecification:
         CPUCredits: ""
-      ElasticGpuSpecifications:
-        - Type: ""
-      ElasticInferenceAccelerators:
-        - Count: 0
-          Type: ""
       EnclaveOptions:
         Enabled: false
       HibernationOptions:
