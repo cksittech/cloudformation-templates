@@ -78,6 +78,11 @@ Resources:
                   SecretArn: ""
       FabricConfiguration:
         RecoveryLatencyMode: ""
+        SwitchingMode: ""
+        SwitchingConfiguration:
+          Immediate: {}
+          KeyFrame:
+            KeyFrameWaitMilliseconds: 0
       MaintenanceConfiguration:
         Default: {}
         PreferredDayTime:

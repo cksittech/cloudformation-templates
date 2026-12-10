@@ -11,3 +11,6 @@ Resources:
       Permissions:
         - Actions: []
           Principal: ""
+      Tags:
+        - Key: ""
+          Value: ""

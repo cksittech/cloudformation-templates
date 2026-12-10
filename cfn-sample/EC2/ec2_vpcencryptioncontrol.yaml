@@ -4,8 +4,10 @@ Resources:
   CfnSampleEc2Vpcencryptioncontrol:
     Type: AWS::EC2::VPCEncryptionControl
     Properties:
+      ApiGatewayV2ExclusionInput: ""
       EgressOnlyInternetGatewayExclusionInput: ""
       ElasticFileSystemExclusionInput: ""
+      GlobalAcceleratorExclusionInput: ""
       InternetGatewayExclusionInput: ""
       LambdaExclusionInput: ""
       Mode: ""

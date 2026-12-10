@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleConnectcampaignsv2Instanceintegration:
+    Type: AWS::ConnectCampaignsV2::InstanceIntegration
+    Properties:
+      ConnectInstanceId: ""
+      IntegrationArn: ""
+      IntegrationType: ""
+      ObjectTypeNames: {}

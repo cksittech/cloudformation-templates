@@ -16,8 +16,15 @@ Resources:
       SnapshotId: ""
       SourceVolumeId: ""
       Throughput: 0
+      TrimOnAttach: ""
       VolumeInitializationRate: 0
       VolumeType: ""
+      MultiAvailabilityZoneConfiguration:
+        ConfigurationType: ""
+        ForceDetachStandby: false
+        StandbyAvailabilityZones:
+          - AvailabilityZone: ""
+            AvailabilityZoneId: ""
       Tags:
         - Key: ""
           Value: ""

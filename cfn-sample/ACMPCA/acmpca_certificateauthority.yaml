@@ -68,6 +68,8 @@ Resources:
         OcspConfiguration:
           Enabled: false
           OcspCustomCname: ""
+      ServiceAffiliation:
+        ServiceAffiliationCode: ""
       Subject:
         CommonName: ""
         Country: ""

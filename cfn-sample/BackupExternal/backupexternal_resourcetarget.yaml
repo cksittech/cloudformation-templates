@@ -1,0 +1,41 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleBackupexternalResourcetarget:
+    Type: AWS::BackupExternal::ResourceTarget
+    Properties:
+      Arn: ""
+      Name: ""
+      TargetConfigurationSource: ""
+      Tags:
+        - Key: ""
+          Value: ""
+      TargetConfiguration:
+        MssqlDatabase:
+          BackupStreamCount: 0
+          FullBackupAfterDays: 0
+          FullBackupAfterScheduleExpression: ""
+          IsCopyOnlyFull: false
+          LogBackupFrequencyInMinutes: 0
+        NasFilesystem:
+          AllowUnencryptedDataTransfer: false
+        OracledbDatabase:
+          BackupChannelCount: 0
+          BackupNodeHostName: ""
+          FullBackupAfterDays: 0
+          FullBackupAfterScheduleExpression: ""
+          LogBackupFrequencyInMinutes: 0
+          LogRetentionOnHostInHours: 0
+        ServerFilesystem:
+          BackupConsistency: ""
+          PostBackupScript:
+            ScriptParams: ""
+            ScriptPath: ""
+            TimeoutInMinutes: 0
+          PreBackupScript:
+            ContinueBackupOnScriptFailure: false
+            ScriptParams: ""
+            ScriptPath: ""
+            TimeoutInMinutes: 0
+        VmwareVm:
+          BackupConsistency: ""

@@ -23,7 +23,9 @@ Resources:
         - FlowArn: ""
       MulticastSettings:
         Sources:
-          - SourceIp: ""
+          - SecondarySourceIp: ""
+            SecondaryUrl: ""
+            SourceIp: ""
             Url: ""
       RouterSettings:
         EncryptionType: ""

@@ -4,6 +4,7 @@ Resources:
   CfnSampleSecurityhubHubv2:
     Type: AWS::SecurityHub::HubV2
     Properties:
+      SecurityHubPlan: ""
       NetworkScanning:
         Status: ""
       Tags: {}

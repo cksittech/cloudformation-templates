@@ -30,6 +30,9 @@ Resources:
               ProviderArn: ""
               Scopes: []
               CustomParameters: {}
+            SvidCredentialProvider:
+              Audiences: []
+              SigningAlgorithm: ""
       MetadataConfiguration:
         AllowedQueryParameters: []
         AllowedRequestHeaders: []

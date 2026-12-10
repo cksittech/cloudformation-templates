@@ -4,6 +4,7 @@ Resources:
   CfnSampleRolesanywhereCrl:
     Type: AWS::RolesAnywhere::CRL
     Properties:
+      AliasName: ""
       CrlData: ""
       Enabled: false
       Name: ""

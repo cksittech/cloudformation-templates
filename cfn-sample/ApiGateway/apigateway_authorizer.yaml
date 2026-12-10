@@ -14,3 +14,13 @@ Resources:
       ProviderARNs: []
       RestApiId: ""
       Type: ""
+      JwtConfiguration:
+        DefaultAlgorithms: []
+        Issuers:
+          - Audiences: []
+            Issuer: ""
+            AdditionalClaims:
+              - ClaimName: ""
+                ExpectedValues: []
+                Format: ""
+                Required: false

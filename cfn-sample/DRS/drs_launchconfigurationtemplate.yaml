@@ -10,6 +10,7 @@ Resources:
       LaunchDisposition: ""
       LaunchIntoSourceInstance: false
       PostLaunchEnabled: false
+      RecoveryMode: ""
       TargetInstanceTypeRightSizingMethod: ""
       Licensing:
         OsByol: false

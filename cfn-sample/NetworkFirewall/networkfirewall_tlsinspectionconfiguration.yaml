@@ -13,7 +13,8 @@ Resources:
               RevokedStatusAction: ""
               UnknownStatusAction: ""
             Scopes:
-              - Protocols: []
+              - DeploymentMode: ""
+                Protocols: []
                 DestinationPorts:
                   - FromPort: 0
                     ToPort: 0

@@ -1,0 +1,71 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleBackupexternalResourceprovider:
+    Type: AWS::BackupExternal::ResourceProvider
+    Properties:
+      ApplianceArn: ""
+      AutoDeleteNotFoundTargetsAfterDays: 0
+      Name: ""
+      ProviderType: ""
+      SecretConfigurationArn: ""
+      TargetTagKeysToSync: []
+      ProviderConfiguration:
+        MssqlServer:
+          Endpoint: ""
+        NasShare:
+          Protocol: ""
+          SharePath: ""
+        OracledbCluster:
+          AlternativeEndpoint: ""
+          Endpoint: ""
+        OracledbServer:
+          Endpoint: ""
+        ServerHost:
+          Endpoint: ""
+        VmwareEsxi:
+          Endpoint: ""
+          MaxConcurrentStreamsPerDatastore: 0
+          MinFreeDatastoreSpaceForBackupGB: 0
+          MinFreeDatastoreSpaceForBackupPercentage: 0
+        VmwareVcenter:
+          Endpoint: ""
+          MaxConcurrentStreamsPerDatastore: 0
+          MaxConcurrentVmBackups: 0
+          MinFreeDatastoreSpaceForBackupGB: 0
+          MinFreeDatastoreSpaceForBackupPercentage: 0
+      Tags:
+        - Key: ""
+          Value: ""
+      TargetConfiguration:
+        MssqlDatabase:
+          BackupStreamCount: 0
+          FullBackupAfterDays: 0
+          FullBackupAfterScheduleExpression: ""
+          IsCopyOnlyFull: false
+          LogBackupFrequencyInMinutes: 0
+        NasFilesystem:
+          AllowUnencryptedDataTransfer: false
+        OracledbDatabase:
+          BackupChannelCount: 0
+          BackupNodeHostName: ""
+          FullBackupAfterDays: 0
+          FullBackupAfterScheduleExpression: ""
+          LogBackupFrequencyInMinutes: 0
+          LogRetentionOnHostInHours: 0
+        ServerFilesystem:
+          BackupConsistency: ""
+          PostBackupScript:
+            ScriptParams: ""
+            ScriptPath: ""
+            TimeoutInMinutes: 0
+          PreBackupScript:
+            ContinueBackupOnScriptFailure: false
+            ScriptParams: ""
+            ScriptPath: ""
+            TimeoutInMinutes: 0
+        VmwareVm:
+          BackupConsistency: ""
+      TargetTagsOnCreate:
+        - Key: ""
+          Value: ""

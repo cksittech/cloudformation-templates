@@ -1,0 +1,44 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleObservabilityadminConnector:
+    Type: AWS::ObservabilityAdmin::Connector
+    Properties:
+      Name: ""
+      RoleArn: ""
+      ConnectorConfiguration:
+        Azure:
+          ClientIdentifier: ""
+          TenantIdentifier: ""
+      Tags:
+        - Key: ""
+          Value: ""
+      TelemetryManifest:
+        Infrastructure:
+          Azure:
+            SubscriptionId: ""
+            EventHubs:
+              - PartitionCount: 0
+                Tier: ""
+            FlowLogs:
+              AwsManaged:
+                RetentionDays: 0
+              CustomerManaged:
+                StorageAccounts:
+                  - Region: ""
+                    StorageAccountIds: []
+        Source:
+          Azure:
+            - TelemetryTypes: []
+              Scope:
+                Regions: []
+                ResourceTypes: []
+                Resources:
+                  - Region: ""
+                    ResourceIds: []
+                Subscriptions:
+                  Ids: []
+                  All: {}
+                TagFilters:
+                  - Key: ""
+                    Values: []

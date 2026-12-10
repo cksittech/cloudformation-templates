@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleConnectcampaignsv2Instanceonboarding:
+    Type: AWS::ConnectCampaignsV2::InstanceOnboarding
+    Properties:
+      ConnectInstanceId: ""
+      EncryptionConfig:
+        Enabled: false
+        EncryptionType: ""
+        KeyArn: ""

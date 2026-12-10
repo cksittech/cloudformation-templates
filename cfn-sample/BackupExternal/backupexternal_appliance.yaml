@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleBackupexternalAppliance:
+    Type: AWS::BackupExternal::Appliance
+    Properties:
+      ApplianceIamRoleArn: ""
+      ApplianceName: ""
+      EnvironmentType: ""
+      NodeFaultTolerance: 0
+      NetworkConfiguration:
+        DnsServers: []
+        DomainName: ""
+        NtpServers: []
+        SearchDomains: []
+        SubnetGateway: ""
+        SubnetMask: ""
+      Tags:
+        - Key: ""
+          Value: ""

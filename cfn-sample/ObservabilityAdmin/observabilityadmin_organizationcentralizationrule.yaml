@@ -10,6 +10,7 @@ Resources:
           Account: ""
           Region: ""
           DestinationLogsConfiguration:
+            LogGroupDeletionProtection: ""
             BackupConfiguration:
               KmsKeyArn: ""
               Region: ""

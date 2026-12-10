@@ -11,6 +11,7 @@ Resources:
       Name: ""
       ProtocolType: ""
       RoleArn: ""
+      WorkloadIdentityTemplateArn: ""
       AuthorizerConfiguration:
         CustomJWTAuthorizer:
           AllowedAudience: []

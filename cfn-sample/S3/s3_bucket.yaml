@@ -9,6 +9,7 @@ Resources:
       BucketName: ""
       BucketNamePrefix: ""
       BucketNamespace: ""
+      DefaultStorageClass: ""
       ObjectLockEnabled: false
       AccelerateConfiguration:
         AccelerationStatus: ""

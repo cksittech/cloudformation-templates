@@ -9,6 +9,7 @@ Resources:
       PlatformVersion: ""
       ProtocolConfiguration: ""
       RoleArn: ""
+      WorkloadIdentityTemplateArn: ""
       AgentRuntimeArtifact:
         CodeConfiguration:
           EntryPoint: []
@@ -30,6 +31,12 @@ Resources:
             WorkloadIdentities: []
             HostingEnvironments:
               - Arn: ""
+          CertificateConfigurations:
+            - S3:
+                BucketOwnerAccountId: ""
+                Uri: ""
+              SecretsManager:
+                SecretArn: ""
           CustomClaims:
             - InboundTokenClaimName: ""
               InboundTokenClaimValueType: ""
@@ -62,6 +69,11 @@ Resources:
                   ResourceConfigurationIdentifier: ""
       CapacityProviderConfiguration:
         CapacityProviderArn: ""
+        OperatingSystemConfiguration:
+          Linux:
+            PrivilegeMode: ""
+      CpuConfigurations:
+        - Architecture: ""
       EnvironmentVariables: {}
       FilesystemConfigurations:
         - CapacityProviderVolume:

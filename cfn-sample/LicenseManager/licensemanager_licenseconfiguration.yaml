@@ -1,0 +1,23 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleLicensemanagerLicenseconfiguration:
+    Type: AWS::LicenseManager::LicenseConfiguration
+    Properties:
+      Description: ""
+      DisassociateWhenNotFound: false
+      LicenseCount: 0
+      LicenseCountHardLimit: false
+      LicenseCountingType: ""
+      LicenseExpiry: 0
+      LicenseRules: []
+      Name: ""
+      ProductInformationList:
+        - ResourceType: ""
+          ProductInformationFilterList:
+            - ProductInformationFilterComparator: ""
+              ProductInformationFilterName: ""
+              ProductInformationFilterValue: []
+      Tags:
+        - Key: ""
+          Value: ""

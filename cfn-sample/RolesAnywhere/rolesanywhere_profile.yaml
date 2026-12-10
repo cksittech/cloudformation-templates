@@ -5,6 +5,7 @@ Resources:
     Type: AWS::RolesAnywhere::Profile
     Properties:
       AcceptRoleSessionName: false
+      AliasName: ""
       DurationSeconds: 0
       Enabled: false
       ManagedPolicyArns: []

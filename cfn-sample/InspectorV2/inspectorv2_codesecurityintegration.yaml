@@ -7,13 +7,38 @@ Resources:
       Name: ""
       Type: ""
       CreateIntegrationDetails:
+        githubEnterprise:
+          instanceUrl: ""
+          vpcConfiguration:
+            codeConnectionsHostArn: ""
+            securityGroups: []
+            subnetIds: []
+            tlsCertificate: ""
+            vpcEndpointId: ""
+            vpcId: ""
         gitlabSelfManaged:
           accessToken: ""
           instanceUrl: ""
+          vpcConfiguration:
+            codeConnectionsHostArn: ""
+            securityGroups: []
+            subnetIds: []
+            tlsCertificate: ""
+            vpcEndpointId: ""
+            vpcId: ""
       Tags: {}
       UpdateIntegrationDetails:
         github:
           code: ""
           installationId: ""
+          stateToken: ""
+        githubEnterpriseServer:
+          appInstallation:
+            code: ""
+            installationId: ""
+            stateToken: ""
+          appRegistration:
+            manifestCode: ""
         gitlabSelfManaged:
           authCode: ""
+          stateToken: ""

@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleBackupexternalAppliancenode:
+    Type: AWS::BackupExternal::ApplianceNode
+    Properties:
+      ApplianceArn: ""
+      InstanceId: ""
+      Tags:
+        - Key: ""
+          Value: ""

@@ -5,20 +5,23 @@ Resources:
     Type: AWS::NetworkFirewall::Firewall
     Properties:
       AvailabilityZoneChangeProtection: false
+      DeleteAssociatedNatGateways: true
       DeleteProtection: false
       Description: ""
       EnabledAnalysisTypes: []
       FirewallName: ""
       FirewallPolicyArn: ""
       FirewallPolicyChangeProtection: false
-      NoSourcePreservation: false
       SubnetChangeProtection: false
       TransitGatewayId: ""
+      TransparentFilteringNatScope: ""
       VpcId: ""
       AvailabilityZoneMappings:
         - AvailabilityZone: ""
-      NatGatewayMappings:
-        - NatGatewayId: ""
+      NatGatewayCreateMappings:
+        - AllocationIds: []
+          PrivateIps: []
+          SubnetId: ""
       ProxySettings:
         ListenerProperties:
           - Port: 0

@@ -4,6 +4,7 @@ Resources:
   CfnSampleRolesanywhereTrustanchor:
     Type: AWS::RolesAnywhere::TrustAnchor
     Properties:
+      AliasName: ""
       CrlDpRevocationEnabled: false
       Enabled: false
       Name: ""

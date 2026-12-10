@@ -148,7 +148,17 @@ Resources:
             Name:
               Comparison: ""
               Value: ""
+            PurlQualifier:
+              Comparison: ""
+              Key: ""
+              Value: ""
             Release:
+              Comparison: ""
+              Value: ""
+            RuntimeReachability:
+              Comparison: ""
+              Value: ""
+            RuntimeReachabilityReason:
               Comparison: ""
               Value: ""
             SourceLambdaLayerArn:

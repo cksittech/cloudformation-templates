@@ -12,6 +12,7 @@ Resources:
         ReferenceSets:
           IPSetReferences: {}
         RuleVariables:
+          ContextSets: {}
           IPSets: {}
           PortSets: {}
         RulesSource:

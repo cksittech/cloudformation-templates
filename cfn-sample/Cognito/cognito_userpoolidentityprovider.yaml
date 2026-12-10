@@ -8,5 +8,10 @@ Resources:
       ProviderName: ""
       ProviderType: ""
       UserPoolId: ""
+      AcrMapping:
+        Level1: ""
+        Level2: ""
+        Level3: ""
+        Level4: ""
       AttributeMapping: {}
       ProviderDetails: {}

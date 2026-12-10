@@ -9,9 +9,7 @@ Resources:
       DeliveryS3KeyPrefix: ""
       TemplateBody: ""
       TemplateS3Uri: ""
-      ConformancePackInputParameters:
-        - ParameterName: ""
-          ParameterValue: ""
+      ConformancePackInputParameters: {}
       Scope:
         TagKey: ""
         TagValue: ""

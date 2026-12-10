@@ -6,6 +6,7 @@ Resources:
     Properties:
       ConnectionName: ""
       HostArn: ""
+      ProviderEndpoint: ""
       ProviderType: ""
       Tags:
         - Key: ""

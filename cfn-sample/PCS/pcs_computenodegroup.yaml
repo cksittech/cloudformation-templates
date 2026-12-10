@@ -18,6 +18,14 @@ Resources:
         Version: ""
       InstanceConfigs:
         - InstanceType: ""
+      InstanceHealthChecks:
+        DeepHealthChecks:
+          OnStart:
+            Profile: ""
+            RepairAction: ""
+        HealthMonitoring:
+          Mode: ""
+          RepairAction: ""
       NodeLifecycleActions:
         ScriptCachingPolicy: ""
         Stages:
