@@ -10,6 +10,7 @@ Resources:
       PermissionsBoundary: ""
       UserName: ""
       LoginProfile:
+        MaxSigninSessionDuration: 0
         Password: ""
         PasswordResetRequired: false
       Policies:

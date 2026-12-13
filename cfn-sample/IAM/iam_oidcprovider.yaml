@@ -5,8 +5,16 @@ Resources:
     Type: AWS::IAM::OIDCProvider
     Properties:
       ClientIdList: []
+      IdentityCenterInstanceArn: ""
       ThumbprintList: []
       Url: ""
+      ContextProvider:
+        SubjectSourceKey: ""
+        SubjectTypeSourceKey: ""
+        SubjectTypeValue: ""
+        KeyDefinitionList:
+          - SourceKey: ""
+            TargetKey: ""
       Tags:
         - Key: ""
           Value: ""

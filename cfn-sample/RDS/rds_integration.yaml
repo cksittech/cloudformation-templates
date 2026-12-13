@@ -5,6 +5,7 @@ Resources:
     Type: AWS::RDS::Integration
     Properties:
       DataFilter: ""
+      DataRules: ""
       Description: ""
       IntegrationName: ""
       KMSKeyId: ""

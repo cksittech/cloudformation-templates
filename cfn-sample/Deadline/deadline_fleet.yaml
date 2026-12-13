@@ -81,6 +81,10 @@ Resources:
               Min: 0
           InstanceMarketOptions:
             Type: ""
+          MultiRegionConfiguration:
+            RegionSelection:
+              Regions:
+                - Region: ""
           PersistentVolumeConfiguration:
             Iops: 3000
             LastUsedTtlHours: 168

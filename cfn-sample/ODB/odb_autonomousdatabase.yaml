@@ -1,0 +1,98 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleOdbAutonomousdatabase:
+    Type: AWS::ODB::AutonomousDatabase
+    Properties:
+      AdminPasswordSource: ""
+      AllowlistedIps: []
+      AutonomousMaintenanceScheduleType: ""
+      BackupRetentionPeriodInDays: 0
+      ByolComputeCountLimit: 0
+      CharacterSet: ""
+      ComputeCount: 0
+      CpuCoreCount: 0
+      DataStorageSizeInGBs: 0
+      DataStorageSizeInTBs: 0
+      DatabaseEdition: ""
+      DbName: ""
+      DbVersion: ""
+      DbWorkload: ""
+      DisplayName: ""
+      EncryptionKeyProvider: ""
+      IsAutoScalingEnabled: false
+      IsAutoScalingForStorageEnabled: false
+      IsBackupRetentionLocked: false
+      IsLocalDataGuardEnabled: false
+      IsMtlsConnectionRequired: false
+      LicenseModel: ""
+      LocalAdgAutoFailoverMaxDataLossLimit: 0
+      NcharacterSet: ""
+      OdbNetworkId: ""
+      OpenMode: ""
+      PermissionLevel: ""
+      PrivateEndpointIp: ""
+      PrivateEndpointLabel: ""
+      ResourcePoolLeaderId: ""
+      Source: ""
+      StandbyAllowlistedIps: []
+      StandbyAllowlistedIpsSource: ""
+      AdminPasswordSourceConfiguration:
+        ExternalIdType: ""
+        IamRoleArn: ""
+        SecretArn: ""
+      CustomerContactsToSendToOCI:
+        - Email: ""
+      DbToolsDetails:
+        - ComputeCount: 0
+          IsEnabled: false
+          MaxIdleTimeInMinutes: 0
+          Name: ""
+      EncryptionKeyConfiguration:
+        AwsEncryptionKey:
+          ExternalIdType: ""
+          IamRoleArn: ""
+          KmsKeyId: ""
+      LongTermBackupSchedule:
+        IsDisabled: false
+        RepeatCadence: ""
+        RetentionPeriodInDays: 0
+        TimeOfBackup: ""
+      ResourcePoolSummary:
+        IsDisabled: false
+        PoolSize: 0
+      ScheduledOperations:
+        - DayOfWeek: ""
+          ScheduledStartTime: ""
+          ScheduledStopTime: ""
+      SourceConfiguration:
+        CloneToRefreshable:
+          AutoRefreshFrequencyInSeconds: 0
+          AutoRefreshPointLagInSeconds: 0
+          CloneType: ""
+          OpenMode: ""
+          RefreshableMode: ""
+          SourceAutonomousDatabaseId: ""
+          TimeOfAutoRefreshStart: ""
+        CrossRegionDataGuard:
+          SourceAutonomousDatabaseArn: ""
+        CrossRegionDisasterRecovery:
+          IsReplicateAutomaticBackups: false
+          RemoteDisasterRecoveryType: ""
+          SourceAutonomousDatabaseArn: ""
+        DatabaseClone:
+          CloneType: ""
+          SourceAutonomousDatabaseId: ""
+        PointInTimeRestore:
+          CloneTableSpaceList: []
+          CloneType: ""
+          SourceAutonomousDatabaseId: ""
+          Timestamp: ""
+          UseLatestAvailableBackupTimestamp: false
+        RestoreFromBackup:
+          AutonomousDatabaseBackupId: ""
+          CloneTableSpaceList: []
+          CloneType: ""
+      Tags:
+        - Key: ""
+          Value: ""

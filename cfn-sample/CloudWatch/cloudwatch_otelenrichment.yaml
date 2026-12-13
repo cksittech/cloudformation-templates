@@ -4,6 +4,7 @@ Resources:
   CfnSampleCloudwatchOtelenrichment:
     Type: AWS::CloudWatch::OTelEnrichment
     Properties:
+      EnableTagEnrichment: false
       ExcludeFilters:
         - MetricNames: []
           Namespace: ""

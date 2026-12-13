@@ -7,11 +7,20 @@ Resources:
       DeletionProtectionEnabled: false
       KmsEncryptionKey: ""
       PolicyDocument: ""
+      RecoveryPeriodInDays: 0
       MetricGroups:
         - MetricGroup: ""
       MultiRegionProperties:
         Clusters: []
         WitnessRegion: ""
+      Source:
+        PointInTime:
+          SourceClusterIdentifier: ""
+          Target:
+            Timestamp: ""
+            Timespec:
+              Nanoseconds: 0
+              Seconds: 0
       Tags:
         - Key: ""
           Value: ""

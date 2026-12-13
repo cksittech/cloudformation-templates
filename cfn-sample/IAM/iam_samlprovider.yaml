@@ -6,9 +6,17 @@ Resources:
     Properties:
       AddPrivateKey: ""
       AssertionEncryptionMode: ""
+      IdentityCenterInstanceArn: ""
       Name: ""
       RemovePrivateKey: ""
       SamlMetadataDocument: ""
+      ContextProvider:
+        SubjectSourceKey: ""
+        SubjectTypeSourceKey: ""
+        SubjectTypeValue: ""
+        KeyDefinitionList:
+          - SourceKey: ""
+            TargetKey: ""
       PrivateKeyList:
         - KeyId: ""
           Timestamp: ""
