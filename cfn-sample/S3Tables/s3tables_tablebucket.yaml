@@ -21,6 +21,8 @@ Resources:
         Rules:
           - Destinations:
               - DestinationTableBucketARN: ""
+                Metrics:
+                  Status: ""
       StorageClassConfiguration:
         StorageClass: ""
       Tags:

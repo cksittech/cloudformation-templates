@@ -64,6 +64,10 @@ Resources:
               UserTags: {}
         SubmitAutoEvaluationActions:
           - EvaluationFormArn: ""
+            ParticipantSelection:
+              ParticipantIdentifiers: []
+              ParticipantType: ""
+              SelectionMode: ""
         TaskActions:
           - ContactFlowArn: ""
             Description: ""

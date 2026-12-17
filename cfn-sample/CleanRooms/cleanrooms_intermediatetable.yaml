@@ -33,6 +33,8 @@ Resources:
                   Columns:
                     - Name: ""
       PopulationAnalysisConfiguration:
+        JobParameters:
+          AnalysisTemplateArn: ""
         SqlParameters:
           AnalysisTemplateArn: ""
           QueryString: ""

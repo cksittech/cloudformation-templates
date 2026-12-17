@@ -23,6 +23,7 @@ Resources:
           ThreadsPerCore: 0
           TrainingPlanArn: ""
           AutoPatchConfig:
+            IdleWaitWindowInSeconds: 0
             PatchingStrategy: ""
             DeploymentConfig:
               WaitIntervalInSeconds: 0
@@ -35,10 +36,24 @@ Resources:
                 RollbackMaximumBatchSize:
                   Type: ""
                   Value: 0
+            DrainPolicy:
+              DrainTimeoutInSeconds: 0
+              OnDrainTimeout: ""
             PatchSchedule: {}
           CapacityRequirements:
             OnDemand: {}
             Spot: {}
+          DeploymentConfig:
+            WaitIntervalInSeconds: 0
+            AutoRollbackConfiguration:
+              - AlarmName: ""
+            RollingUpdatePolicy:
+              MaximumBatchSize:
+                Type: ""
+                Value: 0
+              RollbackMaximumBatchSize:
+                Type: ""
+                Value: 0
           InstanceRequirements:
             InstanceTypes: []
           InstanceStorageConfigs:

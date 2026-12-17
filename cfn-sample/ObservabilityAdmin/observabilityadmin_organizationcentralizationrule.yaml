@@ -27,15 +27,21 @@ Resources:
           DestinationMetricsConfiguration:
             BackupConfiguration:
               Region: ""
+          DestinationProfilesConfiguration:
+            BackupConfiguration:
+              Region: ""
         Source:
           Regions: []
           Scope: ""
           SourceLogsConfiguration:
+            CentralizeWithDataProtection: ""
             DataSourceSelectionCriteria: ""
             EncryptedLogGroupStrategy: ""
             LogGroupSelectionCriteria: ""
           SourceMetricsConfiguration:
             MetricsSelectionCriteria: ""
+          SourceProfilesConfiguration:
+            ProfilesSelectionCriteria: ""
       Tags:
         - Key: ""
           Value: ""

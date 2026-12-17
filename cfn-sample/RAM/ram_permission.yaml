@@ -6,6 +6,11 @@ Resources:
     Properties:
       Name: ""
       ResourceType: ""
+      Status: ""
+      PermissionTemplateParameters:
+        - Description: ""
+          Name: ""
+          Type: ""
       PolicyTemplate: {}
       Tags:
         - Key: ""

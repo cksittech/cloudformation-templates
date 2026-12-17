@@ -9,7 +9,7 @@ Resources:
       ExceptionLevel: ""
       KmsKeyArn: ""
       Name: ""
-      ProtocolType: ""
+      ProtocolType: "MCP"
       RoleArn: ""
       WorkloadIdentityTemplateArn: ""
       AuthorizerConfiguration:

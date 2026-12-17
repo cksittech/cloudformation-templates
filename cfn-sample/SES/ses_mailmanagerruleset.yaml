@@ -50,6 +50,21 @@ Resources:
                 Relay: ""
               ReplaceRecipient:
                 ReplaceWith: []
+              Reply:
+                ActionFailurePolicy: ""
+                ConfigurationSetName: ""
+                FromEmailAddress: ""
+                RetryTimeMinutes: 0
+                RoleArn: ""
+                Engine:
+                  AgentCoreHarness:
+                    AgentHarnessArn: ""
+                    HarnessQualifier: ""
+                  AgentCoreRuntime:
+                    AgentRuntimeArn: ""
+                    RuntimeQualifier: ""
+                  Lambda:
+                    FunctionArn: ""
               Send:
                 ActionFailurePolicy: ""
                 RoleArn: ""

@@ -10,8 +10,15 @@ Resources:
       Description: ""
       ExecutionRoleArn: ""
       ExtendDeletion: false
+      PolicyClass: ""
       RetainInterval: 0
       State: ""
+      CrossRegionCopyConfiguration:
+        CopyInterval:
+          Interval: 0
+          IntervalUnit: ""
+        Destinations:
+          - TargetRegion: ""
       CrossRegionCopyTargets:
         - TargetRegion: ""
       Exclusions:

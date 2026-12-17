@@ -10,6 +10,11 @@ Resources:
       Principals: []
       ResourceArns: []
       Sources: []
+      PermissionTemplateParameters:
+        - PermissionArn: ""
+          PermissionTemplateParameters:
+            - Name: ""
+              Values: []
       ResourceShareConfiguration:
         ExclusiveAccountAccess: false
         RetainSharingOnAccountLeaveOrganization: false

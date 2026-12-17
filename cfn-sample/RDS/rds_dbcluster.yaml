@@ -27,7 +27,9 @@ Resources:
       EnableGlobalWriteForwarding: false
       EnableHttpEndpoint: false
       EnableIAMDatabaseAuthentication: false
+      EnableInternetAccessGateway: false
       EnableLocalWriteForwarding: false
+      EnableVPCNetworking: false
       Engine: ""
       EngineLifecycleSupport: ""
       EngineMode: ""

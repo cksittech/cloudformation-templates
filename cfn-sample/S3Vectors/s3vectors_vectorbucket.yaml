@@ -8,6 +8,12 @@ Resources:
       EncryptionConfiguration:
         KmsKeyArn: ""
         SseType: "AES256"
+      LoggingConfiguration:
+        TargetBucket: ""
+        TargetPrefix: ""
+        TargetObjectKeyFormat:
+          PartitionedPrefix:
+            PartitionDateSource: ""
       Tags:
         - Key: ""
           Value: ""

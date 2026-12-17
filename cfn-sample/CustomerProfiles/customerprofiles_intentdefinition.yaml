@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleCustomerprofilesIntentdefinition:
+    Type: AWS::CustomerProfiles::IntentDefinition
+    Properties:
+      DomainName: ""
+      IntentDomain: ""
+      Intents:
+        - LastSearchIntentConfig:
+            Enabled: false
+          PriceSensitivityConfig:
+            Enabled: false
+          UpgradeUpsellPropensityConfig:
+            Enabled: false
+          WebSessionSummaryConfig:
+            Enabled: false
+      Tags:
+        - Key: ""
+          Value: ""

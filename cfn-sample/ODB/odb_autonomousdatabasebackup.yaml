@@ -1,0 +1,12 @@
+AWSTemplateFormatVersion: "2010-09-09"
+
+Resources:
+  CfnSampleOdbAutonomousdatabasebackup:
+    Type: AWS::ODB::AutonomousDatabaseBackup
+    Properties:
+      AutonomousDatabaseId: ""
+      DisplayName: ""
+      RetentionPeriodInDays: 0
+      Tags:
+        - Key: ""
+          Value: ""

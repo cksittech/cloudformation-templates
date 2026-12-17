@@ -5,8 +5,6 @@ Resources:
     Type: AWS::Glue::Catalog
     Properties:
       AllowFullTableExternalDataAccess: ""
-      CreateDatabaseDefaultPermissions: []
-      CreateTableDefaultPermissions: []
       Description: ""
       Name: ""
       OverwriteChildResourcePermissionsWithDefault: ""
@@ -17,6 +15,14 @@ Resources:
           DataLakeAccess: false
           DataTransferRole: ""
           KmsKey: ""
+      CreateDatabaseDefaultPermissions:
+        - Permissions: []
+          Principal:
+            DataLakePrincipalIdentifier: ""
+      CreateTableDefaultPermissions:
+        - Permissions: []
+          Principal:
+            DataLakePrincipalIdentifier: ""
       FederatedCatalog:
         ConnectionName: ""
         ConnectionType: ""

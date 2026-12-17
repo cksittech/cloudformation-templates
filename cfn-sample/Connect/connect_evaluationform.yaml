@@ -151,4 +151,5 @@ Resources:
         - Key: ""
           Value: ""
       TargetConfiguration:
+        AutomatedParticipantRole: ""
         ContactInteractionType: ""

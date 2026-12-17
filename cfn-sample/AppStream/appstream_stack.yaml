@@ -47,3 +47,6 @@ Resources:
         - Action: ""
           MaximumLength: 0
           Permission: ""
+      WebAuthnRedirection:
+        Enabled: false
+        ProcessCompatibilityList: []
